@@ -1,15 +1,7 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-
-type Theme = 'dark' | 'light';
-
-type ThemeContextValue = {
-  theme: Theme;
-  toggleTheme: () => void;
-};
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { ThemeContext, type Theme } from './theme-context';
 
 const storageKey = 'hamad-portfolio-theme';
-const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
-
 const getPreferredTheme = (): Theme => {
   if (typeof window === 'undefined') {
     return 'dark';
@@ -43,14 +35,4 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   );
 
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
-}
-
-export function useTheme() {
-  const context = useContext(ThemeContext);
-
-  if (!context) {
-    throw new Error('useTheme must be used inside ThemeProvider');
-  }
-
-  return context;
 }

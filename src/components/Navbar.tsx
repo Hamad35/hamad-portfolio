@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, Moon, Sun, X } from 'lucide-react';
 import { useState } from 'react';
 import { navItems } from '../data/portfolio';
-import { useTheme } from '../context/ThemeContext';
+import { useTheme } from '../context/useTheme';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);

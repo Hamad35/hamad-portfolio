@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { BriefcaseBusiness, GitBranch, Mail } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -7,10 +7,10 @@ export function Footer() {
         <p>© 2026 Hamad. Built with React, Vite, Tailwind CSS, and Framer Motion.</p>
         <div className="flex items-center gap-2">
           <a className="icon-button" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
-            <Github size={18} />
+            <GitBranch size={18} />
           </a>
           <a className="icon-button" href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-            <Linkedin size={18} />
+            <BriefcaseBusiness size={18} />
           </a>
           <a className="icon-button" href="mailto:hello@hamad.dev" aria-label="Email">
             <Mail size={18} />

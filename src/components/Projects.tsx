@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink, GitBranch } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { projectCategories, projects, type ProjectCategory } from '../data/portfolio';
 import { Section } from './Section';
@@ -71,7 +71,7 @@ export function Projects() {
 
                   <div className="mt-6 grid grid-cols-2 gap-3">
                     <a href={project.github} className="compact-button" target="_blank" rel="noreferrer">
-                      <Github size={16} />
+                      <GitBranch size={16} />
                       GitHub
                     </a>
                     <a href={project.demo} className="compact-button compact-button-primary" target="_blank" rel="noreferrer">

@@ -1,6 +1,6 @@
 import { motion, type Variants } from 'framer-motion';
 import { ArrowRight, Download, Sparkles } from 'lucide-react';
-import heroImage from '../assets/hero.png';
+import heroImage from '../assets/profile-card.svg';
 import { stats } from '../data/portfolio';
 
 const containerVariants: Variants = {
